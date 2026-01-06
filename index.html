@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>where are you missing things?</p>
+
+    <!-- botton to reveal kitchen text entry, amount entry and send in botton -->
+    <input type="button" id="kitchenBotton" value="the kitchen" onclick="showInnerHTMLElement(String('kitchenInput'))">
+    <label for="kitchenBotton"></label>
+
+    <!-- div that includes the kitchen text entry, amount entry and send in botton -->
+    <div id="kitchenInput" style="display: none;">
+        <input id="kitchenTextEntry" type="text" value="">
+        <label for="kitchenTextEntry">what's missing in the kitchen? </label>
+
+        <br/>
+
+        <input type="number" id="kitchenAmountEntry" value=""> 
+        <label for="kitchenAmountEntry">How much do you need</label>
+
+        <br/>
+
+        <input type="button" id="kitchenSendInnBotton" value="send inn" onclick="appendToRoomMissinglist(String(`kitchen`))">
+        <label for="kitchenSendInnBotton"></label>
+    </div>
+
+    <br/>
+
+    <!-- botton to reveal bathroom text entry, amount entry and send in botton -->
+    <input type="button" id="bathroomBotton" value="the bathroom" onclick="showInnerHTMLElement(String('bathroomInput'))">
+    <label for="bathroomBotton"></label>
+
+    <!-- div that includes the bathroom text entry, amount entry and send in botton -->
+    <div id="bathroomInput" style="display: none;">
+        <input id="bathroomTextEntry" type="text">
+        <label for="bathroomTextEntry">what's missing in the bathroom? </label>
+        
+        <br/>
+
+        <input type="number" id="bathroomAmountEntry" value=""> 
+        <label for="bathroomAmountEntry">How much do you need</label>
+
+        <br/>
+
+        <input type="button" id="bathroomSendInnBotton" value="send inn" onclick="appendToRoomMissinglist(String('bathroom'))">
+        <label for="bathroomSendInnBotton"></label>
+    </div>
+
+    <br/>
+
+    <!-- botton to reveal hobbyroom text entry, amount entry and send in botton -->
+    <input type="button" id="hobbyroomBotton" value="the hobbyroom" onclick="showInnerHTMLElement(String('hobbyroomInput'))">
+    <label for="hobbyroomBotton"></label>
+
+    <!-- div that includes the hobbyroom text entry, amount entry and send in botton -->
+    <div id="hobbyroomInput" style="display: none;">
+        <input id="hobbyroomTextEntry" type="text">
+        <label for="hobbyroomTextEntry">what's missing in the hobbyroom? </label>
+
+        <br/>
+
+        <input type="number" id="hobbyroomAmountEntry" value=""> 
+        <label for="hobbyroomAmountEntry">How much do you need</label>
+
+        <br/>
+
+        <input type="button" id="hobbyroomSendInnBotton" value="send inn" onclick="appendToRoomMissinglist(String('hobbyroom'))">
+        <label for="hobbyroomSendInnBotton"></label>
+    </div>
+
+    <br/>
+    <br/>
+
+    <!-- denne knappen printer handlelisten -->
+    <input type="button" id="printHandlelisteBotton" value="skriv ut handleliste" onclick="printHandleliste()">
+    <label for="printHandlelisteBotton"></label>
+
+    <!-- dette er der handlelisten blir printet -->
+    <p id="printHandlelisteResultat"></p>
+    
+    <script src="script.js"></script>
+</body>
+</html>
